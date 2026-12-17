@@ -23,6 +23,15 @@ Surge、Loon、Quantumult X、Stash、Shadowrocket 通用：把 Siri 的通用�
 支持 Grok、Claude、GPT、Gemini、DeepSeek，以及 OpenAI 兼容和 Claude 格式的中转，还能添加自己的服务商。
 Responses、Claude 格式和 DeepSeek 可以打开联网搜索，回答附来源卡片。
 
+## iPhone 快速开始
+
+本分支 `wuql/iphone` 基于上游 [1.7.0（d428f19）](https://github.com/SirilLM/siri-llm/tree/d428f19f56bf3b55dd7b9934a83a5f61dbcf7c18)，下方安装链接和脚本都使用 Micuks 的 fork。
+
+1. 在「设置 → Apple 智能与 Siri → 扩展」启用千问，先确认 Siri 可以用千问回答问题。只有 ChatGPT 扩展时，本模块无法接管。
+2. 选下方对应的配置导入代理工具。只信任自己在工具内生成的证书，HTTPS 解密范围限于模块列出的域名。
+3. 保持代理开启，从「反馈与申诉」进入面板。在「模型」填入服务商、模型和 API 密钥，测试连接后保存。密钥留在手机上，勿提交到仓库或分享带令牌的面板网址。
+4. 请 Siri 用千问解释一个概念，到「概览 → 最近请求」核对模型和状态。停用模块即可恢复千问。
+
 ## 打开方法
 
 装好并开启 MITM 后，打开 iOS 设置 → 千问 → 反馈与申诉，浏览器会直接打开设置面板。
@@ -34,25 +43,25 @@ Responses、Claude 格式和 DeepSeek 可以打开联网搜索，回答附来源
 
 ### Surge/Egern 模块
 
-https://raw.githubusercontent.com/SirilLM/siri-llm/main/Siri.LLM.sgmodule
+https://raw.githubusercontent.com/Micuks/siri-llm/wuql/iphone/Siri.LLM.sgmodule
 
 ### Loon 插件
 
-https://raw.githubusercontent.com/SirilLM/siri-llm/main/Siri.LLM.lpx
+https://raw.githubusercontent.com/Micuks/siri-llm/wuql/iphone/Siri.LLM.lpx
 
 ### Quantumult X 远程重写
 
-https://raw.githubusercontent.com/SirilLM/siri-llm/main/Siri.LLM.quanx.conf
+https://raw.githubusercontent.com/Micuks/siri-llm/wuql/iphone/Siri.LLM.quanx.conf
 
 ### Stash 覆写
 
-https://raw.githubusercontent.com/SirilLM/siri-llm/main/Siri.LLM.stoverride
+https://raw.githubusercontent.com/Micuks/siri-llm/wuql/iphone/Siri.LLM.stoverride
 
 覆写参数需要 Stash 5.0 及以上。
 
 ### Shadowrocket 模块
 
-https://raw.githubusercontent.com/SirilLM/siri-llm/main/Siri.LLM.shadowrocket.sgmodule
+https://raw.githubusercontent.com/Micuks/siri-llm/wuql/iphone/Siri.LLM.shadowrocket.sgmodule
 
 脚本用 WebView 引擎，需要 Shadowrocket 2.2.78 及以上。
 
